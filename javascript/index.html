@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Football Touchdown Clicker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: rgb(0, 255, 102);
+      color: white;
+    }
+    #football {
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: rgb(0, 248, 211);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: bold;
+      margin: 50px auto;
+      cursor: pointer;
+      box-shadow: 0 8px #222;
+    }
+    #football:active {
+      transform: scale(0.95);
+    }
+    #score {
+      font-size: 40px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🏈 Touchdown Clicker 🏈</h1>
+  <div id="football">TD!</div>
+  <div id="score">0 Touchdowns</div>
+
+  <script>
+    let touchdowns = 0;
+    const football = document.getElementById("football");
+    const score = document.getElementById("score");
+
+    football.addEventListener("click", () => {
+      touchdowns++;
+      score.textContent = touchdowns + " Touchdowns";
+    });
+    
+  </script>
+</body>
+</html>
